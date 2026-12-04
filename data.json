@@ -479,5 +479,18 @@
     "expDate": "2027-01-15",
     "status": "open",
     "notes": "Sold 2026-11-25 for $2.42/sh ($242 credit), order 6b06f29f, Agentic account 998260764. SPCX ~$115 (-8.5% day), delta 0.19, 51 DTE. Strike above the $142.55 tracker breakeven, below the $151.15 RH share average. GTC BTC $0.97 (60% target)."
+  },
+  {
+    "id": "sofi-cc-1450-dec11",
+    "type": "covered_call",
+    "ticker": "SOFI",
+    "sharesOrContracts": 5,
+    "sharePrice": 16,
+    "strike": 14.5,
+    "premium": 0.05,
+    "openDate": "2026-12-04",
+    "expDate": "2026-12-11",
+    "status": "open",
+    "notes": "Account 998260764 (agentic). Sold 12/04 at $0.05/sh ($25 credit, order 6b12da63, option 48dd46cc). GTC BTC $0.02 working (order 6b12da6e). Strike $14.50 is $0.01 under the $14.51 tracker breakeven floor and below the $15.66 RH avg - Matt chose it as at-the-floor; its own credit covers the gap."
   }
 ]
