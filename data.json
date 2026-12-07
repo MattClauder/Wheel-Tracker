@@ -205,7 +205,7 @@
     "openDate": "2026-09-17",
     "expDate": "2026-10-16",
     "status": "closed_buyback",
-    "notes": "Sold 2026-09-17 for $3.10/sh ($310 credit), order 6aac05ae; bought back 2026-10-01 at $1.24 ($124 debit) via GTC take-profit order 6aac9e3b, clean 1-of-1, no share change — net premium $1.86/sh (+$186, 60% of credit captured). Was funded 9/17 by trimming 1 SPY $700 12/17/27 LEAP at $122.04 plus a small deposit. Third wheel ticker."
+    "notes": "Sold 2026-09-17 for $3.10/sh ($310 credit), order 6aac05ae; bought back 2026-10-01 at $1.24 ($124 debit) via GTC take-profit order 6aac9e3b, clean 1-of-1, no share change \u2014 net premium $1.86/sh (+$186, 60% of credit captured). Was funded 9/17 by trimming 1 SPY $700 12/17/27 LEAP at $122.04 plus a small deposit. Third wheel ticker."
   },
   {
     "id": "hood-cc-125-oct16",
@@ -465,7 +465,7 @@
     "openDate": "2026-11-24",
     "expDate": "2026-12-11",
     "status": "closed_buyback",
-    "notes": "Sold 2026-11-24 for $0.07/sh ($35 credit), order 6b05f94f, filled 5-of-5, Agentic account 998260764. SOFI ~$12.77, delta 0.11, 17 DTE. Strike above the $14.55 tracker breakeven, below the $15.66 RH share average. First leg under Matt's new SOFI short-dated (weeklies) rule; a 1/15 $15 order was cancelled unfilled in its place. GTC BTC $0.03 (~60% target). Sold 11/24 for $0.07/sh ($35 credit); bought back 12/04 at $0.03 ($15 debit) via GTC take-profit (order 6b05f96f) - net premium $0.04/sh (+$20, 57% of credit captured)."
+    "notes": "Sold 2026-11-24 for $0.07/sh ($35 credit); bought back 2026-12-04 at $0.03 ($15 debit) via GTC take-profit - net premium $0.04/sh (+$20, 57% of credit captured). Orders 6b05f94f sell / 6b05f96f buyback, Agentic account 998260764."
   },
   {
     "id": "spcx-cc-145-jan15",
@@ -481,7 +481,7 @@
     "notes": "Sold 2026-11-25 for $2.42/sh ($242 credit), order 6b06f29f, Agentic account 998260764. SPCX ~$115 (-8.5% day), delta 0.19, 51 DTE. Strike above the $142.55 tracker breakeven, below the $151.15 RH share average. GTC BTC $0.97 (60% target)."
   },
   {
-    "id": "sofi-cc-1450-dec11",
+    "id": "sofi-cc-14.5-dec11",
     "type": "covered_call",
     "ticker": "SOFI",
     "sharesOrContracts": 5,
@@ -491,6 +491,6 @@
     "openDate": "2026-12-04",
     "expDate": "2026-12-11",
     "status": "open",
-    "notes": "Account 998260764 (agentic). Sold 12/04 at $0.05/sh ($25 credit, order 6b12da63, option 48dd46cc). GTC BTC $0.02 working (order 6b12da6e). Strike $14.50 is $0.01 under the $14.51 tracker breakeven floor and below the $15.66 RH avg - Matt chose it as at-the-floor; its own credit covers the gap."
+    "notes": "Sold 2026-12-04 for $0.05/sh ($25 credit), order 6b12da63, filled 5-of-5 (option 48dd46cc), Agentic account 998260764. Rolled down from the $15 12/11 (bought back $0.03). SOFI ~$12.93, 7 DTE at open. Strike at/below the ~$14.55 tracker breakeven and below the $15.66 RH share average - called away books a small share loss (for the record, not a recommendation). GTC BTC $0.02 working (order 6b12da6e, pending_buy 5)."
   }
 ]
