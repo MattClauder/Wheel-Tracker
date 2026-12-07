@@ -205,7 +205,7 @@
     "openDate": "2026-09-17",
     "expDate": "2026-10-16",
     "status": "closed_buyback",
-    "notes": "Sold 2026-09-17 for $3.10/sh ($310 credit), order 6aac05ae; bought back 2026-10-01 at $1.24 ($124 debit) via GTC take-profit order 6aac9e3b, clean 1-of-1, no share change \u2014 net premium $1.86/sh (+$186, 60% of credit captured). Was funded 9/17 by trimming 1 SPY $700 12/17/27 LEAP at $122.04 plus a small deposit. Third wheel ticker."
+    "notes": "Sold 2026-09-17 for $3.10/sh ($310 credit), order 6aac05ae; bought back 2026-10-01 at $1.24 ($124 debit) via GTC take-profit order 6aac9e3b, clean 1-of-1, no share change — net premium $1.86/sh (+$186, 60% of credit captured). Was funded 9/17 by trimming 1 SPY $700 12/17/27 LEAP at $122.04 plus a small deposit. Third wheel ticker."
   },
   {
     "id": "hood-cc-125-oct16",
@@ -487,10 +487,10 @@
     "sharesOrContracts": 5,
     "sharePrice": 16,
     "strike": 14.5,
-    "premium": 0.05,
+    "premium": 0.03,
     "openDate": "2026-12-04",
     "expDate": "2026-12-11",
-    "status": "open",
-    "notes": "Sold 2026-12-04 for $0.05/sh ($25 credit), order 6b12da63, filled 5-of-5 (option 48dd46cc), Agentic account 998260764. Rolled down from the $15 12/11 (bought back $0.03). SOFI ~$12.93, 7 DTE at open. Strike at/below the ~$14.55 tracker breakeven and below the $15.66 RH share average - called away books a small share loss (for the record, not a recommendation). GTC BTC $0.02 working (order 6b12da6e, pending_buy 5)."
+    "status": "closed_buyback",
+    "notes": "Sold 2026-12-04 for $0.05/sh ($25 credit), order 6b12da63, filled 5-of-5 (option 48dd46cc), Agentic account 998260764. Rolled down from the $15 12/11 (bought back $0.03). SOFI ~$12.93, 7 DTE at open. Strike at/below the ~$14.55 tracker breakeven and below the $15.66 RH share average - called away books a small share loss (for the record, not a recommendation). GTC BTC $0.02 working (order 6b12da6e, pending_buy 5). Bought back 12/07 at $0.02 ($10 debit) via GTC 6b12da6e; net $0.03/sh (+$15, 60% captured)."
   }
 ]
