@@ -544,5 +544,18 @@
     "expDate": "2027-01-08",
     "status": "closed_buyback",
     "notes": "Sold 2026-12-23 for $0.07/sh ($35 credit), order 6b2c1840, filled 5-of-5, Agentic account 998260764. 16 DTE. GTC BTC $0.03, order 6b2c1849. Strike above the $14.47 tracker breakeven. Sold 2026-12-23 for $0.07/sh ($35 credit); bought back 2026-12-29 at $0.03 ($15 debit) via GTC take-profit - net premium $0.04/sh (+$20, 57% of credit captured)."
+  },
+  {
+    "id": "hood-cc-105-feb19",
+    "type": "covered_call",
+    "ticker": "HOOD",
+    "sharesOrContracts": 3,
+    "sharePrice": 108,
+    "strike": 105,
+    "premium": 0.6,
+    "openDate": "2026-12-30",
+    "expDate": "2027-02-19",
+    "status": "open",
+    "notes": "Sold 2026-12-30 for $0.60/sh ($180 credit), order 6b3517fc, filled 3-of-3, Agentic account 998260764. HOOD ~$71.34, delta 0.08, 51 DTE; runs through expected 2/9 earnings. Strike above the ~$100.25 tracker breakeven, below the $106.15 RH share average. GTC BTC $0.24 (60% target), order 6b351d58."
   }
 ]
